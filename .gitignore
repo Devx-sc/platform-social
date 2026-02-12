@@ -1,0 +1,14 @@
+# Node
+node_modules/
+dist/
+
+# Java
+target/
+build/
+
+# Logs
+*.log
+
+# Env
+.env
+environment/
